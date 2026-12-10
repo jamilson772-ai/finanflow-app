@@ -1,0 +1,12 @@
+{
+  "name": "finanflow-pro",
+  "version": "2.0.0",
+  "description": "Controle Financeiro e Faturas",
+  "dependencies": {
+    "@capacitor/android": "^8.5.1",
+    "@capacitor/core": "^8.5.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.5.1"
+  }
+}
